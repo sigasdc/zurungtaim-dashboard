@@ -4,7 +4,7 @@ import tailwindcss from '@tailwindcss/vite';
 import { componentTagger } from 'lovable-tagger';
 
 export default defineConfig(({ mode }) => ({
-  base: '/zurungtaim-dashboard/',
+  base: "/zurungtaim-dashboard/",
   plugins: [
     tailwindcss(),
     react(),
